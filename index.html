@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mega Tools Lab - All-in-One Online Tools</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-tools"></i>
+                <span>Mega Tools Lab</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#tools" class="nav-link">Tools</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">Mega Tools Lab</span>
+            </h1>
+            <p class="hero-subtitle">All-in-One Online Tools Platform</p>
+            <p class="hero-description">
+                Free online tools for video downloading, PDF processing, image enhancement and more. 
+                No registration required - use instantly!
+            </p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <i class="fas fa-users"></i>
+                    <span>50,000+ Users</span>
+                </div>
+                <div class="stat">
+                    <i class="fas fa-bolt"></i>
+                    <span>Fast Processing</span>
+                </div>
+                <div class="stat">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>100% Secure</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-tool">
+                <i class="fab fa-youtube"></i>
+            </div>
+            <div class="floating-tool">
+                <i class="fab fa-instagram"></i>
+            </div>
+            <div class="floating-tool">
+                <i class="fab fa-pinterest"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Top Advertisement Space -->
+    <section class="ad-section">
+        <div class="ad-container">
+            <div class="ad-space top-ad">
+                <!-- Google Adsense Space -->
+                <p>Advertisement Space</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="tools-section" id="tools">
+        <div class="container">
+            <h2 class="section-title">Our Powerful Tools</h2>
+            <p class="section-subtitle">Choose from our collection of free online tools</p>
+            
+            <div class="tools-grid">
+                <!-- YouTube Downloader -->
+                <div class="tool-card" data-tool="youtube">
+                    <div class="tool-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3>YouTube Video Downloader</h3>
+                    <p>Download videos from YouTube in MP4 format with high quality</p>
+                    <button class="tool-btn" onclick="openTool('youtube')">Use Tool</button>
+                </div>
+
+                <!-- Instagram Downloader -->
+                <div class="tool-card" data-tool="instagram">
+                    <div class="tool-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram Video Downloader</h3>
+                    <p>Download videos and reels from Instagram easily</p>
+                    <button class="tool-btn" onclick="openTool('instagram')">Use Tool</button>
+                </div>
+
+                <!-- Pinterest Downloader -->
+                <div class="tool-card" data-tool="pinterest">
+                    <div class="tool-icon">
+                        <i class="fab fa-pinterest"></i>
+                    </div>
+                    <h3>Pinterest Downloader</h3>
+                    <p>Download images and videos from Pinterest boards</p>
+                    <button class="tool-btn" onclick="openTool('pinterest')">Use Tool</button>
+                </div>
+
+                <!-- PDF Size Reducer -->
+                <div class="tool-card" data-tool="pdf-reducer">
+                    <div class="tool-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>PDF Size Reducer</h3>
+                    <p>Compress PDF files without losing quality</p>
+                    <button class="tool-btn" onclick="openTool('pdf-reducer')">Use Tool</button>
+                </div>
+
+                <!-- Photos to PDF -->
+                <div class="tool-card" data-tool="photos-pdf">
+                    <div class="tool-icon">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <h3>Photos to PDF Converter</h3>
+                    <p>Convert multiple images to a single PDF document</p>
+                    <button class="tool-btn" onclick="openTool('photos-pdf')">Use Tool</button>
+                </div>
+
+                <!-- Image Quality Enhancer -->
+                <div class="tool-card" data-tool="image-enhancer">
+                    <div class="tool-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3>Image Quality Enhancer</h3>
+                    <p>Enhance and improve your image quality automatically</p>
+                    <button class="tool-btn" onclick="openTool('image-enhancer')">Use Tool</button>
+                </div>
+
+                <!-- Image Size Reducer -->
+                <div class="tool-card" data-tool="image-reducer">
+                    <div class="tool-icon">
+                        <i class="fas fa-compress-alt"></i>
+                    </div>
+                    <h3>Image Size Reducer</h3>
+                    <p>Compress images while maintaining good quality</p>
+                    <button class="tool-btn" onclick="openTool('image-reducer')">Use Tool</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Center Advertisement Space -->
+    <section class="ad-section">
+        <div class="ad-container">
+            <div class="ad-space center-ad">
+                <!-- Google Adsense Space -->
+                <p>Advertisement Space</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Mega Tools Lab</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your All-in-One Online Tools Platform</h3>
+                    <p>
+                        Mega Tools Lab provides free, fast, and reliable online tools for your daily needs. 
+                        From video downloading to image processing and PDF management, we've got you covered.
+                    </p>
+                    <div class="features-list">
+                        <div class="feature">
+                            <i class="fas fa-rocket"></i>
+                            <span>Lightning Fast Processing</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-lock"></i>
+                            <span>Secure & Private</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-desktop"></i>
+                            <span>No Installation Required</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>Completely Free</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-element">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tool Modals -->
+    <div id="toolModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalBody">
+                <!-- Tool content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Advertisement -->
+    <section class="ad-section">
+        <div class="ad-container">
+            <div class="ad-space footer-ad">
+                <!-- Google Adsense Space -->
+                <p>Advertisement Space</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-tools"></i>
+                    <span>Mega Tools Lab</span>
+                </div>
+                <p>&copy; 2024 Mega Tools Lab. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
